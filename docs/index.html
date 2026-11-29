@@ -3818,7 +3818,7 @@ try{const syncbox=$('syncbox');if(syncbox)syncbox.appendChild(createDeviceTransf
 
   // 4) Point clignotant dans l'onglet quand une nouvelle réponse/message arrive en arrière-plan.
   const favicon=document.querySelector('link[rel~="icon"]');
-  const baseFavicon=favicon?favicon.getAttribute('href')||'logo.png':'logo.png';
+  const baseFavicon='favicon.png';
   let noticeActive=false,blinkState=false,blinkTimer=0;
   const pageTitle='IA API V13';
   function faviconData(showDot){
